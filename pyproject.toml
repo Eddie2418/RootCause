@@ -1,0 +1,13 @@
+[project]
+name = "rootcause"
+version = "0.1.0"
+description = "Find the root causes behind a support queue from a CSV export of tickets."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
